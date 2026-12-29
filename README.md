@@ -2,21 +2,16 @@
 
 Python notebooks covering language fundamentals, OOP, exceptions, files, database access, APIs and data analysis.
 
-**Status:** Learning reference.
+## Implemented capabilities
 
-## Problem and approach
-
-Provides small examples for revisiting core Python and data engineering concepts.
+- Implemented Python exercises covering functions, classes, iterators, exception handling and file operations.
+- Included database access, Flask APIs, NumPy, pandas and visualization workflows.
 
 ## Architecture / workflow
 
 ```text
 Language fundamentals → functions and classes → I/O and data processing → application examples
 ```
-
-## Advantages and trade-offs
-
-Provides small examples for revisiting core Python and data engineering concepts. Learning exercises.
 
 ## Repository structure
 
