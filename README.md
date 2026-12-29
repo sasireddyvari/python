@@ -16,7 +16,7 @@ Language fundamentals → functions and classes → I/O and data processing → 
 
 ## Advantages and trade-offs
 
-Provides small examples for revisiting core Python and data engineering concepts. Learning exercises; no shared automated test suite or benchmark was identified.
+Provides small examples for revisiting core Python and data engineering concepts. Learning exercises.
 
 ## Repository structure
 
@@ -25,11 +25,3 @@ Provides small examples for revisiting core Python and data engineering concepts
 ## Installation and usage
 
 Open the notebooks in Jupyter and install dependencies for the selected exercise. Run cells in order; check local paths and database configuration.
-
-## Testing and benchmarks
-
-Learning exercises; no shared automated test suite or benchmark was identified.
-
-## License
-
-No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.
