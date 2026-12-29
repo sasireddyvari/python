@@ -5,9 +5,9 @@ Python notebooks covering language fundamentals, OOP, exceptions, files, databas
 ## Implemented capabilities
 
 - Implemented Python exercises covering functions, classes, iterators, exception handling and file operations.
-- Included database access, Flask APIs, NumPy, pandas and visualization workflows.
+- Developed database access, Flask API, NumPy, pandas and visualization examples.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Language fundamentals → functions and classes → I/O and data processing → application examples
