@@ -1,20 +1,35 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Python Engineering Foundations
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Python notebooks covering language fundamentals, OOP, exceptions, files, database access, APIs and data analysis.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+**Status:** Learning reference.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Problem and approach
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+Provides small examples for revisiting core Python and data engineering concepts.
+
+## Architecture / workflow
+
+```text
+Language fundamentals → functions and classes → I/O and data processing → application examples
+```
+
+## Advantages and trade-offs
+
+Provides small examples for revisiting core Python and data engineering concepts. Learning exercises; no shared automated test suite or benchmark was identified.
+
+## Repository structure
+
+`1.Sasi_Py_Basics.ipynb` — fundamentals; `6.Sasi_Py_OOPS Concepts.ipynb` — OOP; `Numpy/`, `Pandas/` — data processing; `generate_primes.py` — standalone exercise.
+
+## Installation and usage
+
+Open the notebooks in Jupyter and install dependencies for the selected exercise. Run cells in order; check local paths and database configuration.
+
+## Testing and benchmarks
+
+Learning exercises; no shared automated test suite or benchmark was identified.
+
+## License
+
+No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.
